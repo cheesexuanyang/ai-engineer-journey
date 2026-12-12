@@ -1,0 +1,13 @@
+def square(n):
+    total = n * n
+    return total
+
+print(square(4))
+
+def is_even(n):
+    if n % 2 == 0:
+        return True
+    else:
+        return False
+
+print(is_even(7))
